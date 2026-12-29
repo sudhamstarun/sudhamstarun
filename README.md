@@ -4,7 +4,8 @@
 
 **Senior AI Engineer @ Balyasny Asset Management L.P. · Hong Kong**
 
-[![GitHub Followers](https://img.shields.io/github/followers/sudhamstarun?style=flat-square&color=cba6f7&label=Followers)](https://github.com/sudhamstarun?tab=followers)
+[![Website](https://img.shields.io/badge/Website-tarunsud.dev-cba6f7?style=flat-square&logo=googlechrome&logoColor=white)](https://tarunsud.dev)
+[![GitHub Followers](https://img.shields.io/github/followers/sudhamstarun?style=flat-square&color=f9e2af&label=Followers)](https://github.com/sudhamstarun?tab=followers)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Tarun%20Sudhams-89b4fa?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tarun-sudhams-560a6815a/)
 [![Email](https://img.shields.io/badge/Email-tarun.sudhams1997%40gmail.com-a6e3a1?style=flat-square&logo=gmail&logoColor=white)](mailto:tarun.sudhams1997@gmail.com)
 [![Location](https://img.shields.io/badge/Hong%20Kong-313244?style=flat-square&logo=googlemaps&logoColor=f38ba8)](#)
@@ -15,20 +16,17 @@
 
 ### About
 
-- Building AI & NLP systems in quantitative finance at **Balyasny Asset Management L.P.**
+- Architecting the next generation of agentic platform to build and maintain data engineering pipelines.
 - **B.Eng. Computer Science**, The University of Hong Kong · **M.S. in Data Science**, CU Boulder
-- Interested in applied NLP, sequence labeling, financial data pipelines, and developer tooling
+- Interested in applied NLP, sequence labeling, data engineering, and developer tooling
 - Daily driver: **Ghostty · tmux · Neovim · Zsh · Starship** — themed in [Catppuccin Mocha](https://github.com/sudhamstarun/dotfiles)
 
-### Featured Projects
+### Currently Building
 
-| Repository | Description | Stars |
-|---|---|---:|
-| [`sec-credit-derivatives-nlp`](https://github.com/sudhamstarun/sec-credit-derivatives-nlp) | NLP pipeline analyzing credit default swap usage across 148 GB of U.S. SEC filings | [![Stars](https://img.shields.io/github/stars/sudhamstarun/sec-credit-derivatives-nlp?style=flat-square&color=f9e2af&label=)](https://github.com/sudhamstarun/sec-credit-derivatives-nlp/stargazers) |
-| [`hkjc-web-crawler`](https://github.com/sudhamstarun/hkjc-web-crawler) | Selenium & BeautifulSoup scraper for Hong Kong Jockey Club horse racing data | [![Stars](https://img.shields.io/github/stars/sudhamstarun/hkjc-web-crawler?style=flat-square&color=f9e2af&label=)](https://github.com/sudhamstarun/hkjc-web-crawler/stargazers) |
-| [`awesome-ner`](https://github.com/sudhamstarun/awesome-ner) | BiLSTM-CRF, BiLSTM-CNN-CRF & CRF sequence labeling for finance-domain NER (PyTorch & TensorFlow) | [![Stars](https://img.shields.io/github/stars/sudhamstarun/awesome-ner?style=flat-square&color=f9e2af&label=)](https://github.com/sudhamstarun/awesome-ner/stargazers) |
-| [`cds-search-engine`](https://github.com/sudhamstarun/cds-search-engine) | Flask RESTful search engine over 16,813 historical CDS mentions (2004–2017) | [![Stars](https://img.shields.io/github/stars/sudhamstarun/cds-search-engine?style=flat-square&color=f9e2af&label=)](https://github.com/sudhamstarun/cds-search-engine/stargazers) |
-| [`dotfiles`](https://github.com/sudhamstarun/dotfiles) | macOS dev environment — Ghostty, tmux, Neovim, Zsh & Starship (Catppuccin Mocha) | — |
+| Repository | Description |
+|---|---|
+| [`paneopen`](https://github.com/sudhamstarun/paneopen) | Keep Cmd+Click in the terminal. Tiny native macOS handler that opens file links in your active tmux + Neovim pane. |
+| [`local-ai`](https://github.com/sudhamstarun/local-ai) | Run big local LLMs on Apple Silicon. Get 100% of your RAM back in one command. |
 
 ### Tech Stack
 
