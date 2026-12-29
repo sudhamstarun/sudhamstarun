@@ -25,7 +25,7 @@
 
 | Repository | Description |
 |---|---|
-| [`paneopen`](https://github.com/sudhamstarun/paneopen) | Keep Cmd+Click in the terminal. Tiny native macOS handler that opens file links in your active tmux + Neovim pane. |
+| [`quickpop`](https://github.com/sudhamstarun/quickpop) | Keep Cmd+Click in the terminal. Tiny native macOS handler that opens file links in your active tmux + Neovim pane. |
 | [`llm-ctl`](https://github.com/sudhamstarun/llm-ctl) | Run big local LLMs on Apple Silicon. Get 100% of your RAM back in one command. |
 
 ### Tech Stack
