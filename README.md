@@ -12,7 +12,6 @@
 </div>
 
 ---
-1
 ### About
 
 - Architecting the next generation of agentic platform to build and maintain data engineering pipelines.
