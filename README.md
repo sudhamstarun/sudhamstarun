@@ -5,7 +5,6 @@
 **Senior AI Engineer @ Balyasny Asset Management L.P. · Hong Kong**
 
 [![Website](https://img.shields.io/badge/Website-tarunsud.dev-cba6f7?style=flat-square&logo=googlechrome&logoColor=white)](https://tarunsud.dev)
-[![GitHub Followers](https://img.shields.io/github/followers/sudhamstarun?style=flat-square&color=f9e2af&label=Followers)](https://github.com/sudhamstarun?tab=followers)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Tarun%20Sudhams-89b4fa?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tarun-sudhams-560a6815a/)
 [![Email](https://img.shields.io/badge/Email-tarun.sudhams1997%40gmail.com-a6e3a1?style=flat-square&logo=gmail&logoColor=white)](mailto:tarun.sudhams1997@gmail.com)
 [![Location](https://img.shields.io/badge/Hong%20Kong-313244?style=flat-square&logo=googlemaps&logoColor=f38ba8)](#)
@@ -13,7 +12,7 @@
 </div>
 
 ---
-
+1
 ### About
 
 - Architecting the next generation of agentic platform to build and maintain data engineering pipelines.
