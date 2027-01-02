@@ -23,8 +23,9 @@
 
 | Repository | Description |
 |---|---|
+| [`atrium`](https://github.com/sudhamstarun/atrium) | Local-first personal AI backend on macOS. Combines MCP + REST tools, 1Password secrets, Passkey auth, an approval firewall, and an inbox autopilot PWA. |
+| [`hearth`](https://github.com/sudhamstarun/hearth) | On-demand local LLM controller for Splash on Apple Silicon. Powers Pi and Atrium with RAM-only model switching, coupled GPU limits, and instant memory reclaim. |
 | [`quickpop`](https://github.com/sudhamstarun/quickpop) | Keep Cmd+Click in the terminal. Tiny native macOS handler that opens file links in your active tmux + Neovim pane. |
-| [`llm-ctl`](https://github.com/sudhamstarun/llm-ctl) | Run big local LLMs on Apple Silicon. Get 100% of your RAM back in one command. |
 
 ### Tech Stack
 
